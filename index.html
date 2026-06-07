@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🍪 Cookie Clicker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">🍪 Cookie Clicker</h1>
+
+    <p class="counter">
+      Cookies: <span id="cookie-count">0</span>
+    </p>
+
+    <button id="cookie-btn" class="cookie-btn">🍪</button>
+
+    <p class="click-power">
+      Per click: <span id="click-power">1</span> 🍪
+    </p>
+
+    <div class="goal-block">
+      <p class="goal-title">🏆 Goal: bake 10,000 cookies!</p>
+      <div class="progress-container">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+      <p id="progress-text" class="progress-text">0 / 10000 🍪</p>
+    </div>
+
+    <div id="win-message" class="win-message">
+      <p class="win-emoji">🎉🏆🎉</p>
+      <p class="win-title">YOU WIN!</p>
+      <p class="win-desc">You baked 10,000 cookies! Keep going if you want!</p>
+    </div>
+
+    <div class="shop">
+      <h2 class="shop-title">🛒 Shop</h2>
+
+      <div class="upgrade-card" id="upgrade-grandma">
+        <div class="upgrade-info">
+          <span class="upgrade-name">👵 Grandma</span>
+          <span class="upgrade-desc">+1 🍪 per second</span>
+        </div>
+        <button class="buy-btn" data-upgrade="grandma">
+          Buy: <span id="cost-grandma">50</span> 🍪
+        </button>
+      </div>
+
+      <div class="upgrade-card" id="upgrade-factory">
+        <div class="upgrade-info">
+          <span class="upgrade-name">🏭 Factory</span>
+          <span class="upgrade-desc">+5 🍪 per second</span>
+        </div>
+        <button class="buy-btn" data-upgrade="factory">
+          Buy: <span id="cost-factory">200</span> 🍪
+        </button>
+      </div>
+
+      <div class="upgrade-card" id="upgrade-click2">
+        <div class="upgrade-info">
+          <span class="upgrade-name">⚡ Double Click</span>
+          <span class="upgrade-desc">Click gives 2× more cookies</span>
+        </div>
+        <button class="buy-btn" data-upgrade="click2">
+          Buy: <span id="cost-click2">100</span> 🍪
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
